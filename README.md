@@ -75,3 +75,4 @@ Your browser opens at `http://localhost:8501`. Ask a question!
 ## Security note
 
 Your real API key lives only in `.env`, which is listed in `.gitignore` and **never committed**. Only `.env.example` (with a placeholder) is in the repo.
+Testing "work on short feature branches with clear commit messages"
